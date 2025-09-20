@@ -4,12 +4,16 @@ const PORT = 8081;
 const fs = require("fs");
 
 
-app.get("/usuarios", (req, res) => {
+app.get("/eventos", (req, res) => {
     try {
-        const data = fs.readFileSync("./usuarios.json", "utf-8");
-        let usuarios = JSON.parse(data);
+        const data = fs.readFileSync("./eventos.json", "utf-8");
+        let eventos = JSON.parse(data)
 
-        res.status(200).json(usuarios);
+        const { dataEventos } = req.query;
+        if (dataEventos) {
+            eventos = eventos.filter(evento => evento.data === dataEventos);
+        }
+        res.status(200).json(eventos);
     } catch (error) {
         console.error("Error ao ler arquivos JSON", error);
         res.status(500).json({ message: "Error interno do servidor" });
