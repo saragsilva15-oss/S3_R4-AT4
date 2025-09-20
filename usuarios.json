@@ -1,0 +1,28 @@
+[
+    {
+        "id":1,
+        "nome":"Sara",
+        "email":"sara@gamil.com"
+    },
+    {
+    "id":2,
+    "nome":"Vini",
+    "email":"vini@gmail.com"
+    },
+    {
+        "id":3,
+        "nome":"Alex",
+        "email":"alex@gamil.com"
+    },
+    {
+        "id":4,
+        "nome":"Sofia",
+        "email":"sofia@gmail.com"
+    },
+    {
+        "id":5,
+        "nome":"Selma",
+        "email":"selma@gmail.com"
+
+    }
+]
